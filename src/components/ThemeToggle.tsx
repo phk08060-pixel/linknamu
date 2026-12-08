@@ -15,7 +15,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label="다크모드 전환"
-      className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 text-lg dark:border-neutral-700"
+      className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/70 bg-white/45 text-base backdrop-blur-xl transition hover:bg-white/65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-400 dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10"
     >
       {/* 아이콘은 CSS로 바꿔서 서버·클라이언트 렌더링이 어긋나지 않게 합니다. */}
       <span className="dark:hidden" aria-hidden>

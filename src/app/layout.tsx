@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { profile } from "@/data/profile";
+// 화면에 쓰인 글자 조각만 내려받는 방식의 Pretendard 글꼴
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {

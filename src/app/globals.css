@@ -3,20 +3,38 @@
 @tailwind utilities;
 
 :root {
-  --background: #fafafa;
-  --foreground: #171717;
+  --foreground: #3b2f2a;
+  --background: #fdf8ee;
+  --background-end: #fbdcc6;
+  --glow-top: rgba(255, 196, 160, 0.45);
+  --glow-bottom: rgba(255, 170, 140, 0.35);
   color-scheme: light;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --foreground: #f5ece4;
+  --background: #1c1614;
+  --background-end: #2b1d18;
+  --glow-top: rgba(214, 128, 88, 0.2);
+  --glow-bottom: rgba(180, 90, 70, 0.18);
   color-scheme: dark;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic",
-    sans-serif;
+  font-family: "Pretendard Variable", Pretendard, system-ui, -apple-system,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+/* 화면에 고정된 따뜻한 그라데이션. 번진 빛이 있어야 유리 카드가 살아납니다. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(60% 40% at 10% 18%, var(--glow-top), transparent 70%),
+    radial-gradient(70% 45% at 95% 78%, var(--glow-bottom), transparent 70%),
+    linear-gradient(170deg, var(--background) 0%, var(--background-end) 100%);
 }
