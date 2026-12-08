@@ -13,7 +13,7 @@ export default function ProfileHeader({ name, bio, image }: Profile) {
         alt={`${name} 프로필 사진`}
         width={144}
         height={144}
-        priority
+        preload
         // 이미지를 서버에서 변환하지 않고 그대로 불러옵니다.
         unoptimized
         // 세로 사진은 머리가 잘리지 않도록 위쪽을 기준으로 자릅니다.
