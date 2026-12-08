@@ -21,8 +21,11 @@ http://localhost:3000 에서 확인합니다.
 1. `.env.example`을 `.env.local`로 복사합니다.
 2. `MONGODB_URI`에 Atlas 연결 문자열을 넣고 서버를 다시 시작합니다.
 
-클릭 수는 `linknamu` DB의 `clicks` 컬렉션에 링크별로 저장됩니다.
-`MONGODB_URI`가 없어도 페이지는 동작하며, 클릭 수만 저장되지 않습니다.
+클릭 수는 `linknamu` DB의 `clicks` 컬렉션에 링크별로 저장되고, 각 카드 오른쪽에 표시됩니다.
+`MONGODB_URI`가 없어도 페이지는 동작하며, 클릭 수는 저장되지 않고 0회로 보입니다.
+
+- `GET /api/clicks`: 모든 링크의 클릭 수
+- `POST /api/clicks/[id]`: 해당 링크의 클릭 수 1 증가
 
 ## 배포 (Vercel)
 
